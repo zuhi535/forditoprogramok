@@ -224,7 +224,7 @@ int main() {
         }
 
         bool eredmeny = LR0Elemzes(bemenet, true);
-        cout << "\nEredmeny: " << (eredmeny ? "✓ ELFOGADVA" : "✗ ELUTASITVA") << "\n" << endl;
+        cout << "\nEredmeny: " << (eredmeny ? "ELFOGADVA" : "ELUTASITVA") << "\n" << endl;
     }
 
     return 0;
